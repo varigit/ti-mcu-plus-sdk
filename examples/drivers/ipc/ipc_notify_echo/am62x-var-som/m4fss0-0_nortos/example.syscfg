@@ -2,7 +2,7 @@
  * These arguments were used when this file was generated. They will be automatically applied on subsequent loads
  * via the GUI or CLI. Run CLI with '--help' for additional information on how to override these arguments.
  * @cliArgs --device "AM62x" --package "ALW" --part "Default" --context "m4fss0-0" --product "MCU_PLUS_SDK_AM62x@09.02.01"
- * @versions {"tool":"1.19.0+3426"}
+ * @versions {"tool":"1.20.0+3587"}
  */
 
 /**
@@ -25,8 +25,9 @@ const mpu_armv72      = mpu_armv7.addInstance();
  */
 ipc.enableLinuxIpc     = false;
 ipc.r5fss0_0           = "notify";
+ipc.vringSize          = 0;
 ipc.vringAllocationPDK = false;
-ipc.a53ss0_0           = "notify";
+ipc.m4fss0_0           = "notify";
 
 addr_translate1.$name     = "CONFIG_ADDR_TRANSLATE_REGION0";
 addr_translate1.localAddr = 0x80000000;
@@ -43,9 +44,12 @@ addr_translate4.$name      = "CONFIG_ADDR_TRANSLATE_REGION3";
 addr_translate4.systemAddr = 0x60000000;
 addr_translate4.localAddr  = 0x60000000;
 
-debug_log.enableUartLog = true;
-debug_log.uartTrace     = true;
-debug_log.uartLog.$name = "CONFIG_UART0";
+debug_log.enableUartLog                   = true;
+debug_log.uartTrace                       = true;
+debug_log.uartLog.$name                   = "CONFIG_UART0";
+debug_log.uartLog.intrEnable              = "DISABLE";
+debug_log.uartLog.useMcuDomainPeripherals = false;
+debug_log.uartLog.UART.$assign            = "USART2";
 
 mpu_armv71.$name        = "CONFIG_MPU_REGION0";
 mpu_armv71.attributes   = "Device";
@@ -59,6 +63,5 @@ mpu_armv72.size  = 18;
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-debug_log.uartLog.MCU_UART.$suggestSolution     = "MCU_USART0";
-debug_log.uartLog.MCU_UART.RXD.$suggestSolution = "MCU_UART0_RXD";
-debug_log.uartLog.MCU_UART.TXD.$suggestSolution = "MCU_UART0_TXD";
+debug_log.uartLog.UART.RXD.$suggestSolution = "GPMC0_AD8";
+debug_log.uartLog.UART.TXD.$suggestSolution = "GPMC0_AD9";

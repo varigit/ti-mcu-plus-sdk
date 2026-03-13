@@ -170,6 +170,8 @@ $(OUTNAME): syscfg $(SYSCFG_GEN_FILES) $(OBJS) $(LNK_FILES) $(LIBS_NAME)
 	@echo  .
 	@echo  Linking: am62px:mcu-r5fss0-0:nortos:ti-arm-clang $@ ...
 	$(LNK) $(LNKOPTFLAGS) $(LFLAGS) $(LIBS_PATH) -Wl,-m=$(basename $@).map -o $@ $(addprefix $(OBJDIR), $(OBJS)) $(LIBS) $(LNK_FILES)
+	$(RM) dpl_demo.mcu-r5f0_0.${ConfigName}.strip.out
+	$(STRIP) -p $@ -o=dpl_demo.mcu-r5f0_0.${ConfigName}.strip.out
 	@echo  Linking: am62px:mcu-r5fss0-0:nortos:ti-arm-clang $@ Done !!!
 	@echo  .
 
@@ -177,6 +179,7 @@ clean:
 	@echo  Cleaning: am62px:mcu-r5fss0-0:nortos:ti-arm-clang $(OUTNAME) ...
 	$(RMDIR) $(OBJDIR)
 	$(RM) $(OUTNAME)
+	$(RM) dpl_demo.mcu-r5f0_0.${ConfigName}.strip.out
 	$(RM) $(BOOTIMAGE_NAME)
 	$(RM) $(BOOTIMAGE_NAME_XIP)
 	$(RM) $(BOOTIMAGE_NAME_SIGNED)

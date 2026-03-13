@@ -66,6 +66,7 @@ mpu_armv75.$name    = "CONFIG_MPU_DDR";
  */
 ecap1.ECAP.$suggestSolution                     = "ECAP0";
 epwm1.EPWM.$suggestSolution                     = "EHRPWM0";
-debug_log.uartLog.MCU_UART.$suggestSolution     = "MCU_USART0";
-debug_log.uartLog.MCU_UART.RXD.$suggestSolution = "MCU_UART0_RXD";
-debug_log.uartLog.MCU_UART.TXD.$suggestSolution = "MCU_UART0_TXD";
+debug_log.uartLog.useMcuDomainPeripherals = false;
+debug_log.uartLog.UART.$assign            = "USART2";
+debug_log.uartLog.UART.RXD.$assign        = "GPMC0_AD8";
+debug_log.uartLog.UART.TXD.$assign        = "GPMC0_AD9";

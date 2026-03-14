@@ -24,7 +24,7 @@ const mpu_armv75 = mpu_armv7.addInstance();
 gpio1.$name                   = "GPIO_LED";
 gpio1.pinDir                  = "OUTPUT";
 gpio1.useMcuDomainPeripherals = false;
-gpio1.GPIO.gpioPin.$assign    = "MMC1_SDWP";
+gpio1.GPIO.gpioPin.$assign    = "MCASP0_AXR3";
 
 debug_log.enableUartLog = true;
 debug_log.uartLog.$name = "CONFIG_UART0";
@@ -58,7 +58,7 @@ mpu_armv75.$name    = "CONFIG_MPU_DDR";
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-gpio1.GPIO.$suggestSolution                     = "GPIO1";
+gpio1.GPIO.$assign                        = "GPIO1";
 debug_log.uartLog.useMcuDomainPeripherals = false;
 debug_log.uartLog.UART.$assign            = "USART2";
 debug_log.uartLog.UART.RXD.$assign        = "GPMC0_AD8";

@@ -27,7 +27,7 @@ gpio1.$name                    = "GPIO_PUSH_BUTTON";
 gpio1.trigType                 = "RISE_EDGE";
 gpio1.useMcuDomainPeripherals  = true;
 gpio1.MCU_GPIO.gpioPin.pu_pd   = "pu";
-gpio1.MCU_GPIO.gpioPin.$assign = "MCU_MCAN1_TX";
+gpio1.MCU_GPIO.gpioPin.$assign = "MCU_SPI0_D0";
 
 debug_log.enableUartLog = true;
 debug_log.uartTrace     = true;

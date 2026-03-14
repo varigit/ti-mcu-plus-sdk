@@ -24,7 +24,7 @@ const mpu_armv75 = mpu_armv7.addInstance();
 gpio1.trigType                 = "RISE_EDGE";
 gpio1.$name                    = "GPIO_PUSH_BUTTON";
 gpio1.MCU_GPIO.gpioPin.pu_pd   = "pu";
-gpio1.MCU_GPIO.gpioPin.$assign = "MCU_MCAN1_TX";
+gpio1.MCU_GPIO.gpioPin.$assign = "MCU_SPI0_D0";
 
 debug_log.enableUartLog = true;
 debug_log.uartLog.$name = "CONFIG_UART0";

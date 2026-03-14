@@ -24,7 +24,7 @@ const mpu_armv76 = mpu_armv7.addInstance();
  * Write custom configuration values to the imported modules.
  */
 epwm1.$name            = "CONFIG_EPWM0";
-epwm1.EPWM.A.$assign   = "SPI0_CS0";
+epwm1.EPWM.A.$assign   = "MCASP0_AFSR";
 epwm1.EPWM.B.$used     = false;
 epwm1.EPWM.SYNCO.$used = false;
 epwm1.EPWM.SYNCI.rx    = false;

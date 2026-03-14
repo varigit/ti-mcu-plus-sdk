@@ -24,10 +24,10 @@ const mpu_armv75 = mpu_armv7.addInstance();
  * Write custom configuration values to the imported modules.
  */
 ecap1.$name                    = "CONFIG_ECAP0";
-ecap1.ECAP.IN_APWM_OUT.$assign = "EXT_REFCLK1";
+ecap1.ECAP.IN_APWM_OUT.$assign = "MCASP0_AXR2";
 
 epwm1.$name            = "CONFIG_EPWM0";
-epwm1.EPWM.A.$assign   = "SPI0_CS0";
+epwm1.EPWM.A.$assign   = "MCASP0_AFSR";
 epwm1.EPWM.B.$used     = false;
 epwm1.EPWM.SYNCO.$used = false;
 epwm1.EPWM.SYNCI.$used = false;
@@ -64,7 +64,7 @@ mpu_armv75.$name    = "CONFIG_MPU_DDR";
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-ecap1.ECAP.$suggestSolution                     = "ECAP0";
+ecap1.ECAP.$assign = "ECAP2";
 epwm1.EPWM.$suggestSolution                     = "EHRPWM0";
 debug_log.uartLog.useMcuDomainPeripherals = false;
 debug_log.uartLog.UART.$assign            = "USART2";

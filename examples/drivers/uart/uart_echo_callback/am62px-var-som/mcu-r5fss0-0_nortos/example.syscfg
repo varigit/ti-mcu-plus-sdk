@@ -56,6 +56,7 @@ mpu_armv75.$name    = "CONFIG_MPU_DDR";
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-uart1.MCU_UART.$suggestSolution     = "MCU_USART0";
-uart1.MCU_UART.RXD.$suggestSolution = "MCU_UART0_RXD";
-uart1.MCU_UART.TXD.$suggestSolution = "MCU_UART0_TXD";
+uart1.useMcuDomainPeripherals = false;
+uart1.UART.$assign            = "USART2";
+uart1.UART.RXD.$assign        = "GPMC0_AD8";
+uart1.UART.TXD.$assign        = "GPMC0_AD9";

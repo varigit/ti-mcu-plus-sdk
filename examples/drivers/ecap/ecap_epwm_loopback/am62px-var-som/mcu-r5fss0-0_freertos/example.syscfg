@@ -64,7 +64,7 @@ mpu_armv75.$name    = "CONFIG_MPU_DDR";
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-ecap1.ECAP.$assign = "ECAP2";
+ecap1.ECAP.$assign                        = "ECAP2";
 epwm1.EPWM.$suggestSolution                     = "EHRPWM0";
 debug_log.uartLog.useMcuDomainPeripherals = false;
 debug_log.uartLog.UART.$assign            = "USART2";

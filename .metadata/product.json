@@ -1,0 +1,48 @@
+{
+    "name": "MCU_PLUS_SDK_AM62x",
+    "displayName": "MCU+ SDK for AM62x",
+    "version": "11.00.00",
+    "documentationPath": "../docs",
+    "includePaths": [
+        "../source",
+        "../source/networking/enet/core/sysconfig",
+    ],
+    "components": [
+        "/kernel/dpl",
+        "/drivers/drivers",
+        "/board/board",
+        "/fs/fs",
+        "/networking/networking",
+    ],
+    "devices": [
+        "AM62x",
+        "AM62SIP",
+    ],
+    "contexts": {
+        "AM62x": [
+            "m4fss0-0",
+            "r5fss0-0",
+            "a53ss0-0",
+            "a53ss0-1",
+            "a53ss1-0",
+            "a53ss1-1",
+        ],
+        "AM62SIP": [
+            "m4fss0-0",
+            "r5fss0-0",
+            "a53ss0-0",
+            "a53ss0-1",
+            "a53ss1-0",
+            "a53ss1-1",
+        ],
+
+    },
+    "pinmuxUIOptions": {
+        "group": "merged",
+        "hidePeripheralTab": false,
+        "showPinTable": true,
+        "showSignals": true,
+        "showUsed": true
+    },
+    "minToolVersion" : "1.23.0"
+}

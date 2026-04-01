@@ -81,7 +81,7 @@ mpu_armv78.$name    = "HSM_RAM";
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-mcspi1.mcspiChannel[0].MCU_CSn.$suggestSolution  = "MCU_SPI0_CS0";
+mcspi1.mcspiChannel[0].MCU_CSn.$assign           = "MCU_SPI0_CS1";
 mcspi1.MCU_SPI.$suggestSolution                  = "MCU_SPI0";
 debug_log.uartLog.WKUP_UART.$suggestSolution     = "WKUP_USART0";
 debug_log.uartLog.WKUP_UART.RXD.$suggestSolution = "WKUP_UART0_RXD";

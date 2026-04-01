@@ -27,7 +27,7 @@ const mpu_armv72      = mpu_armv7.addInstance();
 gpio1.$name                    = "GPIO_PUSH_BUTTON";
 gpio1.trigType                 = "RISE_EDGE";
 gpio1.MCU_GPIO.gpioPin.pu_pd   = "pu";
-gpio1.MCU_GPIO.gpioPin.$assign = "ball.E5";
+gpio1.MCU_GPIO.gpioPin.$assign = "MCU_MCAN0_RX";
 
 addr_translate1.$name     = "CONFIG_ADDR_TRANSLATE_REGION0";
 addr_translate1.localAddr = 0x80000000;
@@ -59,7 +59,7 @@ mpu_armv72.size  = 18;
  * version of the tool will not impact the pinmux you originally saw.  These lines can be completely deleted in order to
  * re-solve from scratch.
  */
-gpio1.MCU_GPIO.$suggestSolution                 = "MCU_GPIO0";
+gpio1.MCU_GPIO.$assign                    = "MCU_GPIO0";
 debug_log.uartLog.useMcuDomainPeripherals = false;
 debug_log.uartLog.UART.$assign            = "USART2";
 debug_log.uartLog.UART.RXD.$assign        = "GPMC0_AD8";

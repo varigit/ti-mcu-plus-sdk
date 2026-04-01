@@ -27,7 +27,7 @@ const mpu_armv72      = mpu_armv7.addInstance();
 gpio1.pinDir                   = "OUTPUT";
 gpio1.$name                    = "GPIO_LED";
 gpio1.MCU_GPIO.$assign         = "MCU_GPIO0";
-gpio1.MCU_GPIO.gpioPin.$assign = "ball.A7";
+gpio1.MCU_GPIO.gpioPin.$assign = "MCU_MCAN0_TX";
 
 addr_translate1.$name     = "CONFIG_ADDR_TRANSLATE_REGION0";
 addr_translate1.localAddr = 0x80000000;

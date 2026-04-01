@@ -26,8 +26,6 @@ const mpu_armv72      = mpu_armv7.addInstance();
  * Write custom configuration values to the imported modules.
  */
 ipc.enableLinuxIpc = false;
-ipc.a53ss0_0       = "notify_rpmsg";
-ipc.a53ss0_1       = "notify_rpmsg";
 
 addr_translate1.$name     = "CONFIG_ADDR_TRANSLATE_REGION0";
 addr_translate1.localAddr = 0x80000000;

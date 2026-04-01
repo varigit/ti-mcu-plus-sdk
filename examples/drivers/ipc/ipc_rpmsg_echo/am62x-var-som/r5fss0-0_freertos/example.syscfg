@@ -25,8 +25,6 @@ const mpu_armv77 = mpu_armv7.addInstance();
  * Write custom configuration values to the imported modules.
  */
 ipc.enableLinuxIpc = false;
-ipc.a53ss0_0       = "notify_rpmsg";
-ipc.a53ss0_1       = "notify_rpmsg";
 
 clock.instance = "TIMER1";
 

@@ -28,8 +28,8 @@ const mpu_armv78 = mpu_armv7.addInstance();
 ipc.enableLinuxIpc     = false;
 ipc.m4fss0_0           = "notify";
 ipc.vringAllocationPDK = false;
-ipc.a53ss0_0           = "notify";
-ipc.a53ss0_1           = "notify";
+ipc.vringSize          = 0;
+ipc.r5fss0_0           = "notify";
 
 clock.instance = "TIMER1";
 

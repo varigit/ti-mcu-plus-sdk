@@ -27,8 +27,8 @@ const mpu_armv72      = mpu_armv7.addInstance();
 ipc.enableLinuxIpc     = false;
 ipc.r5fss0_0           = "notify";
 ipc.vringAllocationPDK = false;
-ipc.a53ss0_0           = "notify";
-ipc.a53ss0_1           = "notify";
+ipc.vringSize          = 0;
+ipc.m4fss0_0           = "notify";
 
 addr_translate1.$name     = "CONFIG_ADDR_TRANSLATE_REGION0";
 addr_translate1.localAddr = 0x80000000;

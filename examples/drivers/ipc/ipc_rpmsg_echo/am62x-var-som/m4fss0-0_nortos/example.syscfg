@@ -53,9 +53,11 @@ addr_translate5.localAddr  = 0x90000000;
 debug_log.enableUartLog                = true;
 debug_log.uartTrace                    = true;
 debug_log.uartLog.$name                = "CONFIG_UART0";
-debug_log.uartLog.MCU_UART.$assign     = "MCU_USART0";
-debug_log.uartLog.MCU_UART.RXD.$assign = "MCU_UART0_RXD";
-debug_log.uartLog.MCU_UART.TXD.$assign = "MCU_UART0_TXD";
+debug_log.uartLog.useMcuDomainPeripherals = false;
+debug_log.uartLog.UART.$assign            = "USART2";
+debug_log.uartLog.UART.RXD.$assign        = "GPMC0_AD8";
+debug_log.uartLog.UART.TXD.$assign        = "GPMC0_AD9";
+debug_log.uartLog.intrEnable              = "DISABLE";
 
 mpu_armv71.$name        = "CONFIG_MPU_REGION0";
 mpu_armv71.attributes   = "Device";
